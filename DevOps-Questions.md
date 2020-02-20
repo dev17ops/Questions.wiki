@@ -41,8 +41,8 @@ eg: Terraform
 
 #### What ways are you familiar with to deliver a software? What are the advantages and disadvantages of each method?
 > Archive
-  Package
-  Docker images
+> Package
+> Docker images
 
 #### What is open source? 
 > The term open source refers to something people can modify and share because its design is publicly accessible.
