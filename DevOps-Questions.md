@@ -35,7 +35,7 @@ continuous deployment is like continuous delivery, except that releases happen a
 > The word “mutable” means “liable to change,” which makes the term “mutable infrastructure” a very apt one. Mutable infrastructure is IT server infrastructure that is capable of being modified and updated in-place on a regular basis. The changes are applied on top of the existing infrastructure and over time the infrastructure builds up a history of changes. Ansible, Puppet and Chef are examples of tools which follow mutable infrastructure paradigm.
 
 
-An immutable infrastructure is another infrastructure paradigm in which servers are never modified after they’re deployed. If something needs to be updated, fixed, or modified in any way, new servers built from a common image with the appropriate changes are provisioned to replace the old ones. After they’re validated, they’re put into use and the old ones are decommissioned.
+> An immutable infrastructure is another infrastructure paradigm in which servers are never modified after they’re deployed. If something needs to be updated, fixed, or modified in any way, new servers built from a common image with the appropriate changes are provisioned to replace the old ones. After they’re validated, they’re put into use and the old ones are decommissioned.
 The benefits of an immutable infrastructure include more consistency and reliability in your infrastructure and a simpler, more predictable deployment process
 eg: Terraform
 
